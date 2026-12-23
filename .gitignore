@@ -12,6 +12,7 @@ env/
 .ipynb_checkpoints/
 
 # Streamlit (secrets managed via Streamlit Cloud dashboard for public repos)
+.streamlit/secrets.toml
 
 # IDE
 .vscode/

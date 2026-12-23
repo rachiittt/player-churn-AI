@@ -8,7 +8,7 @@
 
 An end-to-end AI system that predicts player churn from in-game behavior data and automatically generates personalised retention strategies. The project combines classical Machine Learning for prediction with an Agentic AI pipeline (LangGraph + RAG + LLM) that reasons about each player's risk and recommends targeted actions.
 
-> **Live Demo:** [Streamlit Cloud](#) · **Dataset:** [Kaggle — Online Gaming Behavior](https://www.kaggle.com/datasets/rabieelkharoua/predict-online-gaming-behavior-dataset)
+> **Live Demo:** [churn-predictor-ai.streamlit.app](https://churn-predictor-ai.streamlit.app/) · **Dataset:** [Kaggle — Online Gaming Behavior](https://www.kaggle.com/datasets/rabieelkharoua/predict-online-gaming-behavior-dataset)
 
 ---
 
